@@ -85,6 +85,33 @@
     },
     {
       "source": "kstartup",
+      "source_id": "179919",
+      "title": "2026년 한국외대 창업보육센터 입주기업 모집 공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179919",
+      "apply_raw": "2026-11-30 ~ 2026-12-06",
+      "apply_start": "2026-11-30",
+      "apply_end": "2026-12-06",
+      "agency": "창업보육센터 지원",
+      "exec_agency": "창업보육센터 지원",
+      "category": "시설ㆍ공간ㆍ보육",
+      "posted_at": "2026-11-30",
+      "status": "마감임박",
+      "location": "경기도 용인시 처인구 모현읍 외대로81, 한국외대 글로벌캠퍼스 창업보육센터 3) 공간구성 : 15평 4) 입주기간 : 최대 5년 5) 입주비용",
+      "founding": "3년미만",
+      "collected_at": "2026-11-30",
+      "key": "kstartup:179919",
+      "track": "C",
+      "score": 9,
+      "region": "경기",
+      "conditional": null,
+      "reasons": [
+        "사무실·공간 키워드: 입주기업, 창업보육, 보육센터",
+        "자동 분류"
+      ],
+      "auto": true
+    },
+    {
+      "source": "kstartup",
       "source_id": "179863",
       "title": "경기과학기술대학교 창업보육센터 입주기업 모집 10차",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179863",
@@ -214,33 +241,6 @@
       "conditional": null,
       "reasons": [
         "핵심 키워드: 로봇, 실증",
-        "자동 분류"
-      ],
-      "auto": true
-    },
-    {
-      "source": "kstartup",
-      "source_id": "179813",
-      "title": "2026년 하반기 서울창업허브 창동 입주기업 모집",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179813",
-      "apply_raw": "2026-11-16 ~ 2026-11-30",
-      "apply_start": "2026-11-16",
-      "apply_end": "2026-11-30",
-      "agency": "서울창업허브 창동 운영",
-      "exec_agency": "서울창업허브 창동 운영",
-      "category": "시설ㆍ공간ㆍ보육",
-      "posted_at": "2026-11-18",
-      "status": "마감임박",
-      "location": "서울특별시 도봉구 마들로13길 84, 서울창업허브 창동 입주공간 월 이용료 ㎡당 5,350원 (VAT별도, 관리비 없음) 입주공간 구성 ▸ 6인",
-      "founding": "7년미만, 10년미만",
-      "collected_at": "2026-11-30",
-      "key": "kstartup:179813",
-      "track": "C",
-      "score": 6,
-      "region": "서울",
-      "conditional": null,
-      "reasons": [
-        "사무실·공간 키워드: 입주기업, 창업허브",
         "자동 분류"
       ],
       "auto": true
@@ -1338,6 +1338,31 @@
     },
     {
       "source": "bizinfo",
+      "source_id": "PBLN_000000000128185",
+      "title": "2026년 4차 반도체 첨단패키징 실증센터 구축사업 수혜기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128185",
+      "apply_raw": "2026-11-26 ~ 2026-12-18",
+      "apply_start": "2026-11-26",
+      "apply_end": "2026-12-18",
+      "agency": "산업통상부",
+      "exec_agency": "광주테크노파크",
+      "category": "기술",
+      "posted_at": "2026-11-30",
+      "status": "접수중",
+      "location": "",
+      "founding": "",
+      "collected_at": "2026-11-30",
+      "key": "bizinfo:PBLN_000000000128185",
+      "track": "A",
+      "score": 3,
+      "region": null,
+      "conditional": null,
+      "reasons": [
+        "핵심 키워드: 실증"
+      ]
+    },
+    {
+      "source": "bizinfo",
       "source_id": "PBLN_000000000128065",
       "title": "2026년 문화기술 활용 콘텐츠개발ㆍ실증지원사업(글로벌 협력) 사업 공고(아시아문화기술실증센터 운영기반구축)",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128065",
@@ -1722,13 +1747,13 @@
     "nipa",
     "snip"
   ],
-  "collected_at": "2026-11-30T13:29:04",
+  "collected_at": "2026-11-30T17:59:33",
   "stats": {
-    "collected": 569,
+    "collected": 574,
     "cards": 32,
     "expired": 2,
-    "candidates": 32,
+    "candidates": 33,
     "excluded": 0,
-    "dropped": 503
+    "dropped": 507
   }
 }
