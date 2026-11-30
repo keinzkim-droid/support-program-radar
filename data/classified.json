@@ -404,33 +404,6 @@
     },
     {
       "source": "kstartup",
-      "source_id": "179798",
-      "title": "성남시 여성플러스센터 창업지원실 입주기업 모집공고",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179798",
-      "apply_raw": "2026-11-16 ~ 2026-11-30",
-      "apply_start": "2026-11-16",
-      "apply_end": "2026-11-30",
-      "agency": "성남시",
-      "exec_agency": "성남시",
-      "category": "시설ㆍ공간ㆍ보육",
-      "posted_at": "2026-11-16",
-      "status": "마감임박",
-      "location": "경기도 성남시 수정구 산성대로475번길 7, 여성플러스센터(8호선 남한산성역 도보5분) - 공간구성 : 개방형 사무공간(122㎡) / 독립형 사",
-      "founding": "",
-      "collected_at": "2026-11-30",
-      "key": "kstartup:179798",
-      "track": "C",
-      "score": 3,
-      "region": "경기",
-      "conditional": null,
-      "reasons": [
-        "사무실·공간 키워드: 입주기업",
-        "자동 분류"
-      ],
-      "auto": true
-    },
-    {
-      "source": "kstartup",
       "source_id": "179873",
       "title": "2026 서울창업허브 공덕 12월 허브아워 - 투자, 유통, 브랜드",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179873",
@@ -906,31 +879,6 @@
   "candidates": [
     {
       "source": "kstartup",
-      "source_id": "179761",
-      "title": "2026년 한라대학교 창업보육센터 11월 신규입주기업 모집 공고",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179761",
-      "apply_raw": "2026-11-09 ~ 2026-11-30",
-      "apply_start": "2026-11-09",
-      "apply_end": "2026-11-30",
-      "agency": "창업보육센터 지원",
-      "exec_agency": "창업보육센터 지원",
-      "category": "시설ㆍ공간ㆍ보육",
-      "posted_at": "2026-11-10",
-      "status": "마감임박",
-      "location": "",
-      "founding": "7년미만",
-      "collected_at": "2026-11-30",
-      "key": "kstartup:179761",
-      "track": "C",
-      "score": 9,
-      "region": null,
-      "conditional": null,
-      "reasons": [
-        "사무실·공간 키워드: 입주기업, 창업보육, 보육센터"
-      ]
-    },
-    {
-      "source": "kstartup",
       "source_id": "179819",
       "title": "2026년 5차 국립공주대학교 창업보육센터 입주기업 모집 2차 연장공고",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179819",
@@ -1132,32 +1080,6 @@
       "reasons": [
         "핵심 키워드: 실증",
         "관련 키워드: 시험평가, 인증"
-      ]
-    },
-    {
-      "source": "kstartup",
-      "source_id": "179803",
-      "title": "「2026 벤처브릿지 오픈이노베이션」 1회차(AI, 미래 모빌리티) 참가 기업 모집의 건_모집 기한 연장",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179803",
-      "apply_raw": "2026-11-23 ~ 2026-11-30",
-      "apply_start": "2026-11-23",
-      "apply_end": "2026-11-30",
-      "agency": "2026년 벤처브릿지 오픈이노베이션 1회차",
-      "exec_agency": "2026년 벤처브릿지 오픈이노베이션 1회차",
-      "category": "멘토링ㆍ컨설팅ㆍ교육",
-      "posted_at": "2026-11-24",
-      "status": "마감임박",
-      "location": "",
-      "founding": "전체",
-      "collected_at": "2026-11-30",
-      "key": "kstartup:179803",
-      "track": "A",
-      "score": 4,
-      "region": null,
-      "conditional": null,
-      "reasons": [
-        "핵심 키워드: AI",
-        "관련 키워드: 모빌리티"
       ]
     },
     {
@@ -1747,13 +1669,13 @@
     "nipa",
     "snip"
   ],
-  "collected_at": "2026-11-30T17:59:33",
+  "collected_at": "2026-11-30T23:36:09",
   "stats": {
-    "collected": 574,
-    "cards": 32,
+    "collected": 566,
+    "cards": 31,
     "expired": 2,
-    "candidates": 33,
+    "candidates": 31,
     "excluded": 0,
-    "dropped": 507
+    "dropped": 502
   }
 }
