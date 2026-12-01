@@ -1110,31 +1110,6 @@
     },
     {
       "source": "kstartup",
-      "source_id": "179856",
-      "title": "서부 경기문화창조허브 공간입주 18기 입주기업 모집",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179856",
-      "apply_raw": "2026-11-04 ~ 2026-12-01",
-      "apply_start": "2026-11-04",
-      "apply_end": "2026-12-01",
-      "agency": "경기콘텐츠진흥원",
-      "exec_agency": "경기콘텐츠진흥원",
-      "category": "시설ㆍ공간ㆍ보육",
-      "posted_at": "2026-11-24",
-      "status": "마감임박",
-      "location": "경기 부천시 원미구 춘의동 4. 입주기간 : 2027. 1. 1. ~ 2027. 12. 31.(12개월) 5. 입주비용 : 1석 당 314,00",
-      "founding": "",
-      "collected_at": "2026-12-01",
-      "key": "kstartup:179856",
-      "track": "C",
-      "score": 3,
-      "region": "경기",
-      "conditional": null,
-      "reasons": [
-        "사무실·공간 키워드: 입주기업"
-      ]
-    },
-    {
-      "source": "kstartup",
       "source_id": "179904",
       "title": "2026년 시흥 R-AI-S-E 워케이션 참가자 모집",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179904",
@@ -1356,6 +1331,31 @@
       "conditional": null,
       "reasons": [
         "핵심 키워드: 로봇"
+      ]
+    },
+    {
+      "source": "bizinfo",
+      "source_id": "PBLN_000000000128211",
+      "title": "2026년 5차 동물세포기반 백신 공공 CDMO 전략적 육성 및 바이오텍 생산지원 사업 수혜기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128211",
+      "apply_raw": "2026-12-01 ~ 2026-12-31",
+      "apply_start": "2026-12-01",
+      "apply_end": "2026-12-31",
+      "agency": "산업통상부",
+      "exec_agency": "동물세포실증지원센터",
+      "category": "기술",
+      "posted_at": "2026-12-01",
+      "status": "접수중",
+      "location": "",
+      "founding": "",
+      "collected_at": "2026-12-01",
+      "key": "bizinfo:PBLN_000000000128211",
+      "track": "A",
+      "score": 3,
+      "region": null,
+      "conditional": null,
+      "reasons": [
+        "핵심 키워드: 실증"
       ]
     },
     {
@@ -1694,13 +1694,13 @@
     "nipa",
     "snip"
   ],
-  "collected_at": "2026-12-01T05:02:14",
+  "collected_at": "2026-12-01T21:04:04",
   "stats": {
-    "collected": 555,
+    "collected": 554,
     "cards": 30,
     "expired": 3,
     "candidates": 32,
     "excluded": 0,
-    "dropped": 490
+    "dropped": 489
   }
 }
