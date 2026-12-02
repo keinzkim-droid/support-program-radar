@@ -1669,13 +1669,13 @@
     "nipa",
     "snip"
   ],
-  "collected_at": "2026-12-02T07:13:02",
+  "collected_at": "2026-12-02T12:45:53",
   "stats": {
-    "collected": 536,
+    "collected": 537,
     "cards": 30,
     "expired": 3,
     "candidates": 31,
     "excluded": 0,
-    "dropped": 472
+    "dropped": 473
   }
 }
