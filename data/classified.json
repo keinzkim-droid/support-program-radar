@@ -487,6 +487,33 @@
     },
     {
       "source": "kstartup",
+      "source_id": "179943",
+      "title": "2026년 국토교통 창업지원센터 입주기업 추가 모집공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179943",
+      "apply_raw": "2026-12-02 ~ 2026-12-11",
+      "apply_start": "2026-12-02",
+      "apply_end": "2026-12-11",
+      "agency": "국토교통과학기술진흥원",
+      "exec_agency": "국토교통과학기술진흥원",
+      "category": "시설ㆍ공간ㆍ보육",
+      "posted_at": "2026-12-03",
+      "status": "마감임박",
+      "location": "판교 제2테크노밸리 글로벌비즈센터 업무동 5층 국토교통 창업지원센터 * 주소 : 경기도 성남시 수정구 창업로 43 4. 입주기간 - 협약체결일로",
+      "founding": "1년미만, 2년미만, 3년미만, 5년미만, 7년미만",
+      "collected_at": "2026-12-03",
+      "key": "kstartup:179943",
+      "track": "C",
+      "score": 3,
+      "region": "판교",
+      "conditional": null,
+      "reasons": [
+        "사무실·공간 키워드: 입주기업",
+        "자동 분류"
+      ],
+      "auto": true
+    },
+    {
+      "source": "kstartup",
       "source_id": "179875",
       "title": "2026년 3차 서울 AI 허브 신규 입주기업 모집",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179875",
@@ -1289,6 +1316,31 @@
     },
     {
       "source": "bizinfo",
+      "source_id": "PBLN_000000000128242",
+      "title": "로봇산업 배터리 공급ㆍ수요기업 협의체 참여 희망 기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128242",
+      "apply_raw": "2026-12-02 ~ 2026-12-09",
+      "apply_start": "2026-12-02",
+      "apply_end": "2026-12-09",
+      "agency": "산업통상부",
+      "exec_agency": "구미전자정보기술원",
+      "category": "기술",
+      "posted_at": "2026-12-03",
+      "status": "마감임박",
+      "location": "",
+      "founding": "",
+      "collected_at": "2026-12-03",
+      "key": "bizinfo:PBLN_000000000128242",
+      "track": "A",
+      "score": 3,
+      "region": null,
+      "conditional": null,
+      "reasons": [
+        "핵심 키워드: 로봇"
+      ]
+    },
+    {
+      "source": "bizinfo",
       "source_id": "PBLN_000000000128157",
       "title": "2027년 상생협력 실증 프로그램 사전 공고",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128157",
@@ -1748,13 +1800,13 @@
     "nipa",
     "snip"
   ],
-  "collected_at": "2026-12-03T12:19:31",
+  "collected_at": "2026-12-03T17:28:38",
   "stats": {
-    "collected": 541,
-    "cards": 32,
+    "collected": 544,
+    "cards": 33,
     "expired": 3,
-    "candidates": 32,
+    "candidates": 33,
     "excluded": 0,
-    "dropped": 474
+    "dropped": 475
   }
 }
