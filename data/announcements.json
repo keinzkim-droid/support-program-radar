@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-07T17:50:38",
+  "collected_at": "2026-12-07T23:24:13",
   "failures": [
     "snip"
   ],
-  "count": 541,
+  "count": 540,
   "items": [
     {
       "source": "bizinfo",
@@ -7789,23 +7789,6 @@
       "status": "",
       "location": "",
       "founding": "1년미만, 2년미만, 3년미만, 5년미만, 7년미만",
-      "collected_at": "2026-12-07"
-    },
-    {
-      "source": "kstartup",
-      "source_id": "179914",
-      "title": "스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179914",
-      "apply_raw": "2026-11-27 ~ 2026-12-07",
-      "apply_start": "2026-11-27",
-      "apply_end": "2026-12-07",
-      "agency": "스타트업법률지원",
-      "exec_agency": "스타트업법률지원",
-      "category": "멘토링ㆍ컨설팅ㆍ교육",
-      "posted_at": "2026-11-27",
-      "status": "",
-      "location": "",
-      "founding": "",
       "collected_at": "2026-12-07"
     },
     {
