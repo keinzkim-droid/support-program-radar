@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "cards": [
     {
       "source": "bizinfo",
@@ -1079,31 +1079,6 @@
       ]
     },
     {
-      "source": "kstartup",
-      "source_id": "179826",
-      "title": "2027 서귀포시 STARTUPBAY  입주기업 9기 모집(~12/07)",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179826",
-      "apply_raw": "2026-11-17 ~ 2026-12-07",
-      "apply_start": "2026-11-17",
-      "apply_end": "2026-12-07",
-      "agency": "2027 스타트업베이 입주기업 9기 모집",
-      "exec_agency": "2027 스타트업베이 입주기업 9기 모집",
-      "category": "시설ㆍ공간ㆍ보육",
-      "posted_at": "2026-11-18",
-      "status": "마감임박",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-07",
-      "key": "kstartup:179826",
-      "track": "C",
-      "score": 3,
-      "region": null,
-      "conditional": null,
-      "reasons": [
-        "사무실·공간 키워드: 입주기업"
-      ]
-    },
-    {
       "source": "bizinfo",
       "source_id": "PBLN_000000000128242",
       "title": "로봇산업 배터리 공급ㆍ수요기업 협의체 참여 희망 기업 모집 공고",
@@ -1694,8 +1669,8 @@
     "collected": 540,
     "cards": 28,
     "expired": 3,
-    "candidates": 34,
+    "candidates": 33,
     "excluded": 0,
-    "dropped": 475
+    "dropped": 476
   }
 }
