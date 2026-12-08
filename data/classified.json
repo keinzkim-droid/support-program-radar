@@ -299,33 +299,6 @@
     },
     {
       "source": "kstartup",
-      "source_id": "179936",
-      "title": "1인기업 & 예비·초기창업자 환영! 강동50+센터 공유사무실 입주자 모집(~26.12.8.(화))",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179936",
-      "apply_raw": "2026-11-27 ~ 2026-12-08",
-      "apply_start": "2026-11-27",
-      "apply_end": "2026-12-08",
-      "agency": "강동50+센터 공유사무실 입주자 모집",
-      "exec_agency": "강동50+센터 공유사무실 입주자 모집",
-      "category": "시설ㆍ공간ㆍ보육",
-      "posted_at": "2026-12-02",
-      "status": "마감임박",
-      "location": "지가 서울시인 예비·초기창업자 및 단체 (※ 강동구민 우선선발) ※ 단체의 경우 구성원의 50% 이상이 40~64세 서울시 거주자로 구성되어야",
-      "founding": "전체",
-      "collected_at": "2026-12-08",
-      "key": "kstartup:179936",
-      "track": "C",
-      "score": 3,
-      "region": "서울",
-      "conditional": null,
-      "reasons": [
-        "사무실·공간 키워드: 사무실",
-        "자동 분류"
-      ],
-      "auto": true
-    },
-    {
-      "source": "kstartup",
       "source_id": "179943",
       "title": "2026년 국토교통 창업지원센터 입주기업 추가 모집공고",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179943",
@@ -824,31 +797,6 @@
     }
   ],
   "candidates": [
-    {
-      "source": "kstartup",
-      "source_id": "179819",
-      "title": "2026년 5차 국립공주대학교 창업보육센터 입주기업 모집 2차 연장공고",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179819",
-      "apply_raw": "2026-11-17 ~ 2026-12-08",
-      "apply_start": "2026-11-17",
-      "apply_end": "2026-12-08",
-      "agency": "창업보육센터및 기업 지원",
-      "exec_agency": "창업보육센터및 기업 지원",
-      "category": "시설ㆍ공간ㆍ보육",
-      "posted_at": "2026-11-18",
-      "status": "마감임박",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-08",
-      "key": "kstartup:179819",
-      "track": "C",
-      "score": 9,
-      "region": null,
-      "conditional": null,
-      "reasons": [
-        "사무실·공간 키워드: 입주기업, 창업보육, 보육센터"
-      ]
-    },
     {
       "source": "kstartup",
       "source_id": "178453",
@@ -1666,12 +1614,12 @@
     "nipa",
     "snip"
   ],
-  "collected_at": "2026-12-08T17:27:53",
+  "collected_at": "2026-12-08T21:17:31",
   "stats": {
-    "collected": 539,
-    "cards": 28,
+    "collected": 537,
+    "cards": 27,
     "expired": 3,
-    "candidates": 33,
+    "candidates": 32,
     "excluded": 0,
     "dropped": 475
   }
