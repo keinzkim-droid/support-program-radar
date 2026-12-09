@@ -1155,6 +1155,31 @@
     },
     {
       "source": "bizinfo",
+      "source_id": "PBLN_000000000128310",
+      "title": "[전남광주] 2026년 3차 지역특화형 스마트공장(식품ㆍ바이오) 구축지원사업(기초) 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128310",
+      "apply_raw": "2026-12-08 ~ 2026-12-18",
+      "apply_start": "2026-12-08",
+      "apply_end": "2026-12-18",
+      "agency": "전남광주통합특별시",
+      "exec_agency": "전남테크노파크",
+      "category": "경영",
+      "posted_at": "2026-12-09",
+      "status": "마감임박",
+      "location": "",
+      "founding": "",
+      "collected_at": "2026-12-09",
+      "key": "bizinfo:PBLN_000000000128310",
+      "track": "B",
+      "score": 3,
+      "region": "전남광주",
+      "conditional": null,
+      "reasons": [
+        "고객사향 키워드: 스마트공장"
+      ]
+    },
+    {
+      "source": "bizinfo",
       "source_id": "PBLN_000000000128185",
       "title": "2026년 4차 반도체 첨단패키징 실증센터 구축사업 수혜기업 모집 공고",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128185",
@@ -1614,13 +1639,13 @@
     "nipa",
     "snip"
   ],
-  "collected_at": "2026-12-09T04:19:35",
+  "collected_at": "2026-12-09T17:04:57",
   "stats": {
     "collected": 535,
     "cards": 27,
     "expired": 3,
-    "candidates": 32,
+    "candidates": 33,
     "excluded": 0,
-    "dropped": 473
+    "dropped": 472
   }
 }
