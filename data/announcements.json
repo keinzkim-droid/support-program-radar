@@ -1,6 +1,7 @@
 {
-  "collected_at": "2026-12-12T01:55:29",
+  "collected_at": "2026-12-12T05:20:33",
   "failures": [
+    "bizinfo",
     "snip"
   ],
   "count": 521,
