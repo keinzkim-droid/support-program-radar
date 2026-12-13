@@ -1,10 +1,9 @@
 {
-  "collected_at": "2026-12-13T04:50:23",
+  "collected_at": "2026-12-13T19:19:06",
   "failures": [
-    "bizinfo",
     "snip"
   ],
-  "count": 518,
+  "count": 517,
   "items": [
     {
       "source": "bizinfo",
@@ -7535,23 +7534,6 @@
       "status": "",
       "location": "",
       "founding": "10년미만",
-      "collected_at": "2026-12-13"
-    },
-    {
-      "source": "kstartup",
-      "source_id": "179950",
-      "title": "경기창업혁신공간 서부권 「스담스담」(오픈 네트워킹) 5회차",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179950",
-      "apply_raw": "2026-12-03 ~ 2026-12-13",
-      "apply_start": "2026-12-03",
-      "apply_end": "2026-12-13",
-      "agency": "(재)경기도경제과학진흥원",
-      "exec_agency": "(재)경기도경제과학진흥원",
-      "category": "행사ㆍ네트워크",
-      "posted_at": "2026-12-03",
-      "status": "",
-      "location": "",
-      "founding": "",
       "collected_at": "2026-12-13"
     },
     {
