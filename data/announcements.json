@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-15T05:17:00",
+  "collected_at": "2026-12-15T11:54:10",
   "failures": [
     "snip"
   ],
-  "count": 507,
+  "count": 508,
   "items": [
     {
       "source": "bizinfo",
@@ -7130,6 +7130,23 @@
     },
     {
       "source": "kstartup",
+      "source_id": "179999",
+      "title": "2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999",
+      "apply_raw": "2026-12-21 ~ 2027-01-07",
+      "apply_start": "2026-12-21",
+      "apply_end": "2027-01-07",
+      "agency": "글로벌스타트업페스티벌(컴업)",
+      "exec_agency": "글로벌스타트업페스티벌(컴업)",
+      "category": "행사ㆍ네트워크",
+      "posted_at": "2026-12-14",
+      "status": "",
+      "location": "",
+      "founding": "",
+      "collected_at": "2026-12-15"
+    },
+    {
+      "source": "kstartup",
       "source_id": "179986",
       "title": "2026년 스타트업 전문 분야 컨설팅 WEEK 참여자 모집",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179986",
@@ -8592,23 +8609,6 @@
     },
     {
       "source": "kiria",
-      "source_id": "IBUS_000000000001251",
-      "title": "「2026년 모빌리티 혁신제품 시험평가 지원」지원 대상 기업 상시모집 공고",
-      "url": "https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001251",
-      "apply_raw": "2026-05-28 ~ 2026-11-15",
-      "apply_start": "2026-05-28",
-      "apply_end": "2026-11-15",
-      "agency": "한국로봇산업진흥원",
-      "exec_agency": "한국로봇산업진흥원",
-      "category": "로봇",
-      "posted_at": "2026-05-28",
-      "status": "진행중",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-08-11"
-    },
-    {
-      "source": "kiria",
       "source_id": "IBUS_000000000001252",
       "title": "2026년 실외이동로봇 기술지원사업 참여기업 모집 공고",
       "url": "https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001252",
@@ -8623,6 +8623,23 @@
       "location": "",
       "founding": "",
       "collected_at": "2026-08-31"
+    },
+    {
+      "source": "kiria",
+      "source_id": "IBUS_000000000001251",
+      "title": "「2026년 모빌리티 혁신제품 시험평가 지원」지원 대상 기업 상시모집 공고",
+      "url": "https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001251",
+      "apply_raw": "2026-05-28 ~ 2026-11-15",
+      "apply_start": "2026-05-28",
+      "apply_end": "2026-11-15",
+      "agency": "한국로봇산업진흥원",
+      "exec_agency": "한국로봇산업진흥원",
+      "category": "로봇",
+      "posted_at": "2026-05-28",
+      "status": "진행중",
+      "location": "",
+      "founding": "",
+      "collected_at": "2026-08-11"
     }
   ]
 }
