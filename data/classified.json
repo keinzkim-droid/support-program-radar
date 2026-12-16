@@ -923,6 +923,32 @@
       ]
     },
     {
+      "source": "kiria",
+      "source_id": "IBUS_000000000001278",
+      "title": "「2026년 창업도시 프로젝트 창업기업 시험인증 분석 지원 사업」 지원대상 기업 모집 공고",
+      "url": "https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001278",
+      "apply_raw": "2026-12-16 ~ 2027-02-26",
+      "apply_start": "2026-12-16",
+      "apply_end": "2027-02-26",
+      "agency": "한국로봇산업진흥원",
+      "exec_agency": "한국로봇산업진흥원",
+      "category": "로봇",
+      "posted_at": "2026-12-16",
+      "status": "접수중",
+      "location": "",
+      "founding": "",
+      "collected_at": "2026-12-16",
+      "key": "kiria:IBUS_000000000001278",
+      "track": "A",
+      "score": 4,
+      "region": null,
+      "conditional": null,
+      "reasons": [
+        "핵심 키워드: 로봇",
+        "관련 키워드: 인증"
+      ]
+    },
+    {
       "source": "bizinfo",
       "source_id": "PBLN_000000000124792",
       "title": "2026년 인증획득제품 해외 실증 지원사업(추경 포함) 추가 모집 공고",
@@ -1096,31 +1122,6 @@
       "conditional": null,
       "reasons": [
         "핵심 키워드: 로봇"
-      ]
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000128407",
-      "title": "2027년 태국 방콕 호레카 전시회 (THAIFEX-HOREC Asia) 한국관 참가 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128407",
-      "apply_raw": "2026-12-15 ~ 2026-12-28",
-      "apply_start": "2026-12-15",
-      "apply_end": "2026-12-28",
-      "agency": "중소벤처기업부",
-      "exec_agency": "한국조리기계공업협동조합",
-      "category": "수출",
-      "posted_at": "2026-12-15",
-      "status": "마감임박",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-16",
-      "key": "bizinfo:PBLN_000000000128407",
-      "track": "A",
-      "score": 3,
-      "region": null,
-      "conditional": null,
-      "reasons": [
-        "핵심 키워드: AI"
       ]
     },
     {
@@ -1584,13 +1585,13 @@
     "nipa",
     "snip"
   ],
-  "collected_at": "2026-12-16T09:33:59",
+  "collected_at": "2026-12-16T19:30:44",
   "stats": {
-    "collected": 505,
+    "collected": 516,
     "cards": 25,
     "expired": 2,
     "candidates": 34,
     "excluded": 0,
-    "dropped": 444
+    "dropped": 455
   }
 }
