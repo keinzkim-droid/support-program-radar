@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-16T19:30:44",
+  "collected_at": "2026-12-17T00:05:20",
   "failures": [
     "snip"
   ],
-  "count": 516,
+  "count": 515,
   "items": [
     {
       "source": "bizinfo",
@@ -2413,23 +2413,6 @@
       "agency": "경기도",
       "exec_agency": "용인시산업진흥원",
       "category": "경영",
-      "posted_at": "2026-05-26",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-16"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000122373",
-      "title": "2026년 과천시 중소기업 및 소상공인 육성자금 이자차액보전 지원계획 변경 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122373",
-      "apply_raw": "예산 소진시까지",
-      "apply_start": null,
-      "apply_end": null,
-      "agency": "경기도",
-      "exec_agency": "기초자치단체",
-      "category": "금융",
       "posted_at": "2026-05-26",
       "status": "",
       "location": "",
@@ -7584,7 +7567,7 @@
       "posted_at": "2026-12-07",
       "status": "",
       "location": "",
-      "founding": "전체",
+      "founding": "",
       "collected_at": "2026-12-16"
     },
     {
