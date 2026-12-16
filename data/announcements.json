@@ -1,10 +1,9 @@
 {
-  "collected_at": "2026-12-16T05:50:11",
+  "collected_at": "2026-12-16T09:33:59",
   "failures": [
-    "bizinfo",
     "snip"
   ],
-  "count": 504,
+  "count": 505,
   "items": [
     {
       "source": "bizinfo",
@@ -7195,6 +7194,23 @@
       "status": "",
       "location": "경기도 고양시 항공대학로 76. 3. 대상 : 설립 5년 미만 창업기업 (공고일 기준), 예비창업자는 입주 3개월 이내 사업자등록 가능자 4.",
       "founding": "",
+      "collected_at": "2026-12-16"
+    },
+    {
+      "source": "kstartup",
+      "source_id": "179980",
+      "title": "2027년 안양산업진흥원 제1차 신규 입주기업 모집 공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179980",
+      "apply_raw": "2027-01-04 ~ 2027-01-06",
+      "apply_start": "2027-01-04",
+      "apply_end": "2027-01-06",
+      "agency": "안양산업진흥원",
+      "exec_agency": "안양산업진흥원",
+      "category": "시설ㆍ공간ㆍ보육",
+      "posted_at": "2026-12-10",
+      "status": "",
+      "location": "안양산업진흥원 본원 : 경기도 안양시 동안구 시민대로 248번길 25 - 안양창업지원센터 : 경기도 안양시 동안구 시민대로 327번길 11-41",
+      "founding": "1년미만, 2년미만, 3년미만, 5년미만, 7년미만, 10년미만",
       "collected_at": "2026-12-16"
     },
     {
