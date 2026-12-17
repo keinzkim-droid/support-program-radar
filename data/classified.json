@@ -849,6 +849,32 @@
     },
     {
       "source": "bizinfo",
+      "source_id": "PBLN_000000000128438",
+      "title": "[인천] 2026년 피지컬 AI 모사ㆍ가상환경 실증 지원사업 참여기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128438",
+      "apply_raw": "2026-12-16 ~ 2026-12-31",
+      "apply_start": "2026-12-16",
+      "apply_end": "2026-12-31",
+      "agency": "인천광역시",
+      "exec_agency": "인천테크노파크",
+      "category": "기술",
+      "posted_at": "2026-12-17",
+      "status": "마감임박",
+      "location": "",
+      "founding": "",
+      "collected_at": "2026-12-17",
+      "key": "bizinfo:PBLN_000000000128438",
+      "track": "A",
+      "score": 6,
+      "region": "인천",
+      "conditional": "조건부 지역",
+      "reasons": [
+        "핵심 키워드: 실증, AI",
+        "조건부: 조건부 지역"
+      ]
+    },
+    {
+      "source": "bizinfo",
       "source_id": "PBLN_000000000128016",
       "title": "AI융합 의료기기 신뢰성 강화 및 성능 평가ㆍ실증 통합지원 사업 재공고",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128016",
@@ -1639,13 +1665,13 @@
     "nipa",
     "snip"
   ],
-  "collected_at": "2026-12-17T12:32:20",
+  "collected_at": "2026-12-17T16:45:01",
   "stats": {
-    "collected": 518,
+    "collected": 516,
     "cards": 27,
     "expired": 2,
-    "candidates": 34,
+    "candidates": 35,
     "excluded": 0,
-    "dropped": 455
+    "dropped": 452
   }
 }
