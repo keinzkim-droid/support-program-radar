@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-17T16:45:01",
+  "collected_at": "2026-12-17T20:13:02",
   "failures": [
     "snip"
   ],
-  "count": 516,
+  "count": 515,
   "items": [
     {
       "source": "bizinfo",
@@ -7334,6 +7334,23 @@
     },
     {
       "source": "kstartup",
+      "source_id": "179997",
+      "title": "동작구 청석창업지원센터 공유오피스 입주기업(창업자 및 예비창업자) 모집 공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179997",
+      "apply_raw": "2026-12-14 ~ 2026-12-30",
+      "apply_start": "2026-12-14",
+      "apply_end": "2026-12-30",
+      "agency": "동작구 청석창업지원센터 공유오피스 입주기업 모집 공고",
+      "exec_agency": "동작구 청석창업지원센터 공유오피스 입주기업 모집 공고",
+      "category": "시설ㆍ공간ㆍ보육",
+      "posted_at": "2026-12-17",
+      "status": "",
+      "location": "",
+      "founding": "",
+      "collected_at": "2026-12-17"
+    },
+    {
+      "source": "kstartup",
       "source_id": "179991",
       "title": "2027. 야탑유스센터 청년성장지원『이룸』카페 초기창업팀 모집",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179991",
@@ -7538,23 +7555,6 @@
     },
     {
       "source": "kstartup",
-      "source_id": "179972",
-      "title": "서대문청년창업센터 기업입주공간 2027년 상반기 입주기업 모집 공고",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179972",
-      "apply_raw": "2026-12-11 ~ 2026-12-17",
-      "apply_start": "2026-12-11",
-      "apply_end": "2026-12-17",
-      "agency": "서대문구청 청년정책과",
-      "exec_agency": "서대문구청 청년정책과",
-      "category": "시설ㆍ공간ㆍ보육",
-      "posted_at": "2026-12-09",
-      "status": "",
-      "location": "",
-      "founding": "전체",
-      "collected_at": "2026-12-17"
-    },
-    {
-      "source": "kstartup",
       "source_id": "179969",
       "title": "2027년 서울창업성장센터 운영사업 입주기업 모집 공고",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179969",
@@ -7738,23 +7738,6 @@
       "status": "",
       "location": "",
       "founding": "7년미만",
-      "collected_at": "2026-12-17"
-    },
-    {
-      "source": "kstartup",
-      "source_id": "179888",
-      "title": "2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179888",
-      "apply_raw": "2026-11-25 ~ 2026-12-17",
-      "apply_start": "2026-11-25",
-      "apply_end": "2026-12-17",
-      "agency": "서울창업허브 창동 운영",
-      "exec_agency": "서울창업허브 창동 운영",
-      "category": "시설ㆍ공간ㆍ보육",
-      "posted_at": "2026-12-02",
-      "status": "",
-      "location": "",
-      "founding": "전체",
       "collected_at": "2026-12-17"
     },
     {

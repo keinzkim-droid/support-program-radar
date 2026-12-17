@@ -326,33 +326,6 @@
     },
     {
       "source": "kstartup",
-      "source_id": "179888",
-      "title": "2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179888",
-      "apply_raw": "2026-11-25 ~ 2026-12-17",
-      "apply_start": "2026-11-25",
-      "apply_end": "2026-12-17",
-      "agency": "서울창업허브 창동 운영",
-      "exec_agency": "서울창업허브 창동 운영",
-      "category": "시설ㆍ공간ㆍ보육",
-      "posted_at": "2026-12-02",
-      "status": "마감임박",
-      "location": "",
-      "founding": "전체",
-      "collected_at": "2026-12-17",
-      "key": "kstartup:179888",
-      "track": "C",
-      "score": 3,
-      "region": "서울",
-      "conditional": null,
-      "reasons": [
-        "사무실·공간 키워드: 창업허브",
-        "자동 분류"
-      ],
-      "auto": true
-    },
-    {
-      "source": "kstartup",
       "source_id": "179978",
       "title": "2026 '글로컬 미래도시 혁신 프로그램' 스타트업 역량 강화 1:1 전문가 멘토링",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179978",
@@ -1665,10 +1638,10 @@
     "nipa",
     "snip"
   ],
-  "collected_at": "2026-12-17T16:45:01",
+  "collected_at": "2026-12-17T20:13:02",
   "stats": {
-    "collected": 516,
-    "cards": 27,
+    "collected": 515,
+    "cards": 26,
     "expired": 2,
     "candidates": 35,
     "excluded": 0,
