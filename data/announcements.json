@@ -1,9 +1,10 @@
 {
-  "collected_at": "2026-12-21T11:18:55",
+  "collected_at": "2026-12-21T15:12:08",
   "failures": [
+    "bizinfo",
     "snip"
   ],
-  "count": 505,
+  "count": 504,
   "items": [
     {
       "source": "bizinfo",
@@ -3899,6 +3900,23 @@
       "collected_at": "2026-12-21"
     },
     {
+      "source": "bizinfo",
+      "source_id": "PBLN_000000000122589",
+      "title": "2026년 제조산업 공정작업용 로봇 엔드이펙터 실증 기반 구축 사업 지원 기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122589",
+      "apply_raw": "2026-05-28 ~ 2026-12-18",
+      "apply_start": "2026-05-28",
+      "apply_end": "2026-12-18",
+      "agency": "산업통상부",
+      "exec_agency": "한국산업기술시험원",
+      "category": "기술",
+      "posted_at": "2026-05-29",
+      "status": "",
+      "location": "",
+      "founding": "",
+      "collected_at": "2026-12-18"
+    },
+    {
       "source": "kiria",
       "source_id": "IBUS_000000000001278",
       "title": "「2026년 창업도시 프로젝트 창업기업 시험인증 분석 지원 사업」 지원대상 기업 모집 공고",
@@ -7470,23 +7488,6 @@
     },
     {
       "source": "kstartup",
-      "source_id": "179965",
-      "title": "2026 서울그린바이오허브(구.서울먹거리창업센터) 19차 입주기업 신규 모집",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179965",
-      "apply_raw": "2026-12-07 ~ 2026-12-21",
-      "apply_start": "2026-12-07",
-      "apply_end": "2026-12-21",
-      "agency": "(주)오픈놀",
-      "exec_agency": "(주)오픈놀",
-      "category": "시설ㆍ공간ㆍ보육",
-      "posted_at": "2026-12-09",
-      "status": "",
-      "location": "주소 : 서울특별시 강동구 천호대로 1139, 강동그린타워 8, 9층 3. 공간구성 : 파티션으로 구분된 오픈스페이스 4. 입주기간 : 6개월",
-      "founding": "",
-      "collected_at": "2026-12-21"
-    },
-    {
-      "source": "kstartup",
       "source_id": "179969",
       "title": "2027년 서울창업성장센터 운영사업 입주기업 모집 공고",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179969",
@@ -8572,23 +8573,6 @@
       "location": "",
       "founding": "",
       "collected_at": "2026-08-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000122589",
-      "title": "2026년 제조산업 공정작업용 로봇 엔드이펙터 실증 기반 구축 사업 지원 기업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122589",
-      "apply_raw": "2026-05-28 ~ 2026-12-18",
-      "apply_start": "2026-05-28",
-      "apply_end": "2026-12-18",
-      "agency": "산업통상부",
-      "exec_agency": "한국산업기술시험원",
-      "category": "기술",
-      "posted_at": "2026-05-29",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-18"
     }
   ]
 }
