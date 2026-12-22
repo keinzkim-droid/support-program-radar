@@ -194,6 +194,33 @@
       "auto": true
     },
     {
+      "source": "kstartup",
+      "source_id": "180022",
+      "title": "호서대학교 서울창업보육센터 신규입주모집 공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180022",
+      "apply_raw": "2026-12-22 ~ 2026-12-24",
+      "apply_start": "2026-12-22",
+      "apply_end": "2026-12-24",
+      "agency": "창업보육센터 지원",
+      "exec_agency": "창업보육센터 지원",
+      "category": "시설ㆍ공간ㆍ보육",
+      "posted_at": "2026-12-22",
+      "status": "마감임박",
+      "location": ")을 호서대학교 서울창업보육센터로 이전(필수) 4) 기업부설연구소 및 연구개발전담부서 단독 입주 가능 신청 시 요청하는 정보(개인정보포함)는 사",
+      "founding": "",
+      "collected_at": "2026-12-22",
+      "key": "kstartup:180022",
+      "track": "C",
+      "score": 6,
+      "region": "서울",
+      "conditional": null,
+      "reasons": [
+        "사무실·공간 키워드: 창업보육, 보육센터",
+        "자동 분류"
+      ],
+      "auto": true
+    },
+    {
       "source": "bizinfo",
       "source_id": "PBLN_000000000126910",
       "title": "AI기반 슬립테크 국제협력 실증 확산 지원사업 기업지원 공고(국제공인시험 지원)",
@@ -269,6 +296,33 @@
       "conditional": null,
       "reasons": [
         "사무실·공간 키워드: 창업허브",
+        "자동 분류"
+      ],
+      "auto": true
+    },
+    {
+      "source": "kstartup",
+      "source_id": "180017",
+      "title": "[서울시립대학교 캠퍼스타운]  2027년「서울 임팩트 트랙 시스템」창업경진대회 및 캠퍼스타운 입주기업 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180017",
+      "apply_raw": "2026-12-21 ~ 2026-12-27",
+      "apply_start": "2026-12-21",
+      "apply_end": "2026-12-27",
+      "agency": "[서울시립대학교 캠퍼스타운] 2027년 「서울 임팩트 트랙 시스템」 창업경진대회 및 캠퍼스타운 입주기업 모집",
+      "exec_agency": "[서울시립대학교 캠퍼스타운] 2027년 「서울 임팩트 트랙 시스템」 창업경진대회 및 캠퍼스타운 입주기업 모집",
+      "category": "시설ㆍ공간ㆍ보육",
+      "posted_at": "2026-12-22",
+      "status": "마감임박",
+      "location": "(센터위치 주소) - SI CORE : 서울특별시 동대문구 서울시립대로 163, 서울시립대학교 창의혁신관(제2공학관) 4층 - SI STATIO",
+      "founding": "전체",
+      "collected_at": "2026-12-22",
+      "key": "kstartup:180017",
+      "track": "C",
+      "score": 3,
+      "region": "서울",
+      "conditional": null,
+      "reasons": [
+        "사무실·공간 키워드: 입주기업",
         "자동 분류"
       ],
       "auto": true
@@ -1481,13 +1535,13 @@
     "nipa",
     "snip"
   ],
-  "collected_at": "2026-12-22T16:56:42",
+  "collected_at": "2026-12-22T20:44:54",
   "stats": {
-    "collected": 504,
-    "cards": 22,
+    "collected": 505,
+    "cards": 24,
     "expired": 2,
     "candidates": 33,
     "excluded": 0,
-    "dropped": 447
+    "dropped": 446
   }
 }

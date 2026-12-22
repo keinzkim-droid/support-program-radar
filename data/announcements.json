@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-22T16:56:42",
+  "collected_at": "2026-12-22T20:44:54",
   "failures": [
     "snip"
   ],
-  "count": 504,
+  "count": 505,
   "items": [
     {
       "source": "bizinfo",
@@ -7198,6 +7198,40 @@
     },
     {
       "source": "kstartup",
+      "source_id": "180017",
+      "title": "[서울시립대학교 캠퍼스타운]  2027년「서울 임팩트 트랙 시스템」창업경진대회 및 캠퍼스타운 입주기업 모집",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180017",
+      "apply_raw": "2026-12-21 ~ 2026-12-27",
+      "apply_start": "2026-12-21",
+      "apply_end": "2026-12-27",
+      "agency": "[서울시립대학교 캠퍼스타운] 2027년 「서울 임팩트 트랙 시스템」 창업경진대회 및 캠퍼스타운 입주기업 모집",
+      "exec_agency": "[서울시립대학교 캠퍼스타운] 2027년 「서울 임팩트 트랙 시스템」 창업경진대회 및 캠퍼스타운 입주기업 모집",
+      "category": "시설ㆍ공간ㆍ보육",
+      "posted_at": "2026-12-22",
+      "status": "",
+      "location": "(센터위치 주소) - SI CORE : 서울특별시 동대문구 서울시립대로 163, 서울시립대학교 창의혁신관(제2공학관) 4층 - SI STATIO",
+      "founding": "전체",
+      "collected_at": "2026-12-22"
+    },
+    {
+      "source": "kstartup",
+      "source_id": "180022",
+      "title": "호서대학교 서울창업보육센터 신규입주모집 공고",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180022",
+      "apply_raw": "2026-12-22 ~ 2026-12-24",
+      "apply_start": "2026-12-22",
+      "apply_end": "2026-12-24",
+      "agency": "창업보육센터 지원",
+      "exec_agency": "창업보육센터 지원",
+      "category": "시설ㆍ공간ㆍ보육",
+      "posted_at": "2026-12-22",
+      "status": "",
+      "location": ")을 호서대학교 서울창업보육센터로 이전(필수) 4) 기업부설연구소 및 연구개발전담부서 단독 입주 가능 신청 시 요청하는 정보(개인정보포함)는 사",
+      "founding": "",
+      "collected_at": "2026-12-22"
+    },
+    {
+      "source": "kstartup",
       "source_id": "180014",
       "title": "2027년 상반기 광진경제허브센터 신규 입주기업 모집 공고",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180014",
@@ -7568,23 +7602,6 @@
       "status": "",
       "location": "서울시 성북구 화랑로 14길 5 KIST V1동 (6호선 상월곡역 도보 5분) 상기 일정은 사업운영기관의 내부사정으로 변경될 수 있습니다. 지원",
       "founding": "7년미만",
-      "collected_at": "2026-12-22"
-    },
-    {
-      "source": "kstartup",
-      "source_id": "179908",
-      "title": "2027년 한국장학재단 창업기숙사 입주생 모집 안내",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179908",
-      "apply_raw": "2026-11-27 ~ 2026-12-22",
-      "apply_start": "2026-11-27",
-      "apply_end": "2026-12-22",
-      "agency": "한국장학재단",
-      "exec_agency": "한국장학재단",
-      "category": "창업교육",
-      "posted_at": "2026-12-04",
-      "status": "",
-      "location": "공간구성 입주기간 입주비용 1. 입주공간 모집규모(총 195명) - 서울 53명, 부산 46명, 대구 36명, 광주 32명, 대전 28명 2.",
-      "founding": "전체",
       "collected_at": "2026-12-22"
     },
     {
