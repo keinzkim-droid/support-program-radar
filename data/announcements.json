@@ -1,7 +1,6 @@
 {
-  "collected_at": "2026-12-25T15:42:17",
+  "collected_at": "2026-12-25T20:17:36",
   "failures": [
-    "bizinfo",
     "snip"
   ],
   "count": 499,
@@ -3881,23 +3880,6 @@
       "location": "",
       "founding": "",
       "collected_at": "2026-12-25"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000122589",
-      "title": "2026년 제조산업 공정작업용 로봇 엔드이펙터 실증 기반 구축 사업 지원 기업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122589",
-      "apply_raw": "2026-05-28 ~ 2026-12-18",
-      "apply_start": "2026-05-28",
-      "apply_end": "2026-12-18",
-      "agency": "산업통상부",
-      "exec_agency": "한국산업기술시험원",
-      "category": "기술",
-      "posted_at": "2026-05-29",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-18"
     },
     {
       "source": "kiria",
@@ -8488,6 +8470,23 @@
       "location": "",
       "founding": "",
       "collected_at": "2026-08-31"
+    },
+    {
+      "source": "bizinfo",
+      "source_id": "PBLN_000000000122589",
+      "title": "2026년 제조산업 공정작업용 로봇 엔드이펙터 실증 기반 구축 사업 지원 기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122589",
+      "apply_raw": "2026-05-28 ~ 2026-12-18",
+      "apply_start": "2026-05-28",
+      "apply_end": "2026-12-18",
+      "agency": "산업통상부",
+      "exec_agency": "한국산업기술시험원",
+      "category": "기술",
+      "posted_at": "2026-05-29",
+      "status": "",
+      "location": "",
+      "founding": "",
+      "collected_at": "2026-12-18"
     }
   ]
 }
