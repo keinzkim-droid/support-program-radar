@@ -1195,31 +1195,6 @@
       ]
     },
     {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000128540",
-      "title": "2026년 3차 AI 기반 분산에너지 특화지역 지원 사업 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128540",
-      "apply_raw": "2027-02-10 ~ 2027-02-22",
-      "apply_start": "2027-02-10",
-      "apply_end": "2027-02-22",
-      "agency": "기후에너지환경부",
-      "exec_agency": "한국에너지공단",
-      "category": "기술",
-      "posted_at": "2026-12-24",
-      "status": "접수중",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-28",
-      "key": "bizinfo:PBLN_000000000128540",
-      "track": "A",
-      "score": 3,
-      "region": null,
-      "conditional": null,
-      "reasons": [
-        "핵심 키워드: AI"
-      ]
-    },
-    {
       "source": "kstartup",
       "source_id": "177493",
       "title": "2026년 ICT혁신센터 입주기업 모집공고(상시)",
@@ -1454,13 +1429,13 @@
     "nipa",
     "snip"
   ],
-  "collected_at": "2026-12-28T12:06:06",
+  "collected_at": "2026-12-28T16:12:25",
   "stats": {
-    "collected": 497,
+    "collected": 498,
     "cards": 21,
     "expired": 2,
-    "candidates": 33,
+    "candidates": 32,
     "excluded": 0,
-    "dropped": 441
+    "dropped": 443
   }
 }
