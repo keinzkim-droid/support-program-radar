@@ -1119,6 +1119,31 @@
     },
     {
       "source": "bizinfo",
+      "source_id": "PBLN_000000000128580",
+      "title": "2027년 청년 AI 첫 일자리 경력지원 사업 참여기업 모집 공고",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128580",
+      "apply_raw": "2027-01-06 ~ 2027-01-21",
+      "apply_start": "2027-01-06",
+      "apply_end": "2027-01-21",
+      "agency": "고용노동부",
+      "exec_agency": "한국산업인력공단",
+      "category": "인력",
+      "posted_at": "2026-12-29",
+      "status": "접수중",
+      "location": "",
+      "founding": "",
+      "collected_at": "2026-12-29",
+      "key": "bizinfo:PBLN_000000000128580",
+      "track": "A",
+      "score": 3,
+      "region": null,
+      "conditional": null,
+      "reasons": [
+        "핵심 키워드: AI"
+      ]
+    },
+    {
+      "source": "bizinfo",
       "source_id": "PBLN_000000000128358",
       "title": "2027년 로봇활용 제조혁신 지원사업 공고",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128358",
@@ -1190,6 +1215,56 @@
       "conditional": null,
       "reasons": [
         "핵심 키워드: AI"
+      ]
+    },
+    {
+      "source": "bizinfo",
+      "source_id": "PBLN_000000000128565",
+      "title": "2027년 녹색기술 해외 현지실증 지원사업 신규과제 모집 공고(자유공모)",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128565",
+      "apply_raw": "2027-01-11 ~ 2027-01-29",
+      "apply_start": "2027-01-11",
+      "apply_end": "2027-01-29",
+      "agency": "기후에너지환경부",
+      "exec_agency": "한국환경산업기술원",
+      "category": "수출",
+      "posted_at": "2026-12-29",
+      "status": "접수중",
+      "location": "",
+      "founding": "",
+      "collected_at": "2026-12-29",
+      "key": "bizinfo:PBLN_000000000128565",
+      "track": "A",
+      "score": 3,
+      "region": null,
+      "conditional": null,
+      "reasons": [
+        "핵심 키워드: 실증"
+      ]
+    },
+    {
+      "source": "nipa",
+      "source_id": "17066",
+      "title": "KAIN 싱가포르 AI 프로젝트 수행기업 사무공간 시범지원 모집 공고",
+      "url": "https://www.nipa.kr/home/2-2/17066",
+      "apply_raw": "D-36",
+      "apply_start": null,
+      "apply_end": "2027-02-03",
+      "agency": "정보통신산업진흥원",
+      "exec_agency": "정보통신산업진흥원",
+      "category": "ICT",
+      "posted_at": "2026-12-29",
+      "status": "접수중",
+      "location": "",
+      "founding": "",
+      "collected_at": "2026-12-29",
+      "key": "nipa:17066",
+      "track": "C",
+      "score": 3,
+      "region": null,
+      "conditional": null,
+      "reasons": [
+        "사무실·공간 키워드: 사무공간"
       ]
     },
     {
@@ -1427,13 +1502,13 @@
     "nipa",
     "snip"
   ],
-  "collected_at": "2026-12-29T13:54:51",
+  "collected_at": "2026-12-29T17:45:57",
   "stats": {
-    "collected": 496,
+    "collected": 500,
     "cards": 20,
     "expired": 2,
-    "candidates": 33,
+    "candidates": 36,
     "excluded": 0,
-    "dropped": 441
+    "dropped": 442
   }
 }
