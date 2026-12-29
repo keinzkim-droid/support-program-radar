@@ -31,33 +31,6 @@
     },
     {
       "source": "kstartup",
-      "source_id": "179910",
-      "title": "동국대학교 창업보육센터(서울) 신규 입주기업 모집 공고",
-      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179910",
-      "apply_raw": "2026-11-27 ~ 2026-12-29",
-      "apply_start": "2026-11-27",
-      "apply_end": "2026-12-29",
-      "agency": "창업보육센터 지원",
-      "exec_agency": "창업보육센터 지원",
-      "category": "시설ㆍ공간ㆍ보육",
-      "posted_at": "2026-12-17",
-      "status": "마감임박",
-      "location": "(주소) : 동국대학교 충무로관 내(서울특별시 중구 퇴계로36길 2) - 입주예정일 : 2027.01.15. - 입주비용 1) 입주보증금 : 3",
-      "founding": "",
-      "collected_at": "2026-12-29",
-      "key": "kstartup:179910",
-      "track": "C",
-      "score": 9,
-      "region": "서울",
-      "conditional": null,
-      "reasons": [
-        "사무실·공간 키워드: 입주기업, 창업보육, 보육센터",
-        "자동 분류"
-      ],
-      "auto": true
-    },
-    {
-      "source": "kstartup",
       "source_id": "179866",
       "title": "[안양대학교 창업보육센터] 2026년 하반기 신규 입주기업 모집",
       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179866",
@@ -1454,10 +1427,10 @@
     "nipa",
     "snip"
   ],
-  "collected_at": "2026-12-29T02:30:43",
+  "collected_at": "2026-12-29T13:54:51",
   "stats": {
-    "collected": 497,
-    "cards": 21,
+    "collected": 496,
+    "cards": 20,
     "expired": 2,
     "candidates": 33,
     "excluded": 0,
