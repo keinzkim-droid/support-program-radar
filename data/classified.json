@@ -1190,6 +1190,31 @@
     },
     {
       "source": "nipa",
+      "source_id": "17075",
+      "title": "「2027년 AI컴퓨팅 자원 운용지원 사업」 GPU 사용자 모집(27-1차) 공고",
+      "url": "https://www.nipa.kr/home/2-2/17075",
+      "apply_raw": "D-31",
+      "apply_start": null,
+      "apply_end": "2027-01-31",
+      "agency": "정보통신산업진흥원",
+      "exec_agency": "정보통신산업진흥원",
+      "category": "ICT",
+      "posted_at": "2026-12-31",
+      "status": "접수중",
+      "location": "",
+      "founding": "",
+      "collected_at": "2026-12-31",
+      "key": "nipa:17075",
+      "track": "A",
+      "score": 3,
+      "region": null,
+      "conditional": null,
+      "reasons": [
+        "핵심 키워드: AI"
+      ]
+    },
+    {
+      "source": "nipa",
       "source_id": "17066",
       "title": "KAIN 싱가포르 AI 프로젝트 수행기업 사무공간 시범지원 모집 공고",
       "url": "https://www.nipa.kr/home/2-2/17066",
@@ -1448,13 +1473,13 @@
     "nipa",
     "snip"
   ],
-  "collected_at": "2026-12-31T12:57:33",
+  "collected_at": "2026-12-31T17:18:59",
   "stats": {
-    "collected": 490,
+    "collected": 486,
     "cards": 18,
     "expired": 1,
-    "candidates": 37,
+    "candidates": 38,
     "excluded": 0,
-    "dropped": 434
+    "dropped": 429
   }
 }
