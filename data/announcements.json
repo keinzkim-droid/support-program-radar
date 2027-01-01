@@ -1,10 +1,10 @@
 {
-  "collected_at": "2027-01-01T00:07:04",
+  "collected_at": "2027-01-01T13:01:18",
   "failures": [
     "snip",
     "kstartup"
   ],
-  "count": 484,
+  "count": 456,
   "items": [
     {
       "source": "bizinfo",
@@ -21,7 +21,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -38,7 +38,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -55,7 +55,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -72,7 +72,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -89,7 +89,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -106,7 +106,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -123,7 +123,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -140,7 +140,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -157,7 +157,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -174,7 +174,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -191,7 +191,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -208,7 +208,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -225,7 +225,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -242,7 +242,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -259,7 +259,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -276,7 +276,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -293,7 +293,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -310,7 +310,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -327,7 +327,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -344,7 +344,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -361,7 +361,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -378,7 +378,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -395,7 +395,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -412,7 +412,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -429,7 +429,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -446,7 +446,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -463,7 +463,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -480,7 +480,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -497,7 +497,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -514,7 +514,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -531,7 +531,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -548,7 +548,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -565,7 +565,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -582,7 +582,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -599,7 +599,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -616,7 +616,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -633,7 +633,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -650,24 +650,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000128438",
-      "title": "[인천] 2026년 피지컬 AI 모사ㆍ가상환경 실증 지원사업 참여기업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128438",
-      "apply_raw": "2026-12-16 ~ 2026-12-31",
-      "apply_start": "2026-12-16",
-      "apply_end": "2026-12-31",
-      "agency": "인천광역시",
-      "exec_agency": "인천테크노파크",
-      "category": "기술",
-      "posted_at": "2026-12-17",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -684,7 +667,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -701,7 +684,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -718,24 +701,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000126910",
-      "title": "AI기반 슬립테크 국제협력 실증 확산 지원사업 기업지원 공고(국제공인시험 지원)",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126910",
-      "apply_raw": "2026-09-29 ~ 2026-12-31",
-      "apply_start": "2026-09-29",
-      "apply_end": "2026-12-31",
-      "agency": "산업통상부",
-      "exec_agency": "한국기계전기전자시험연구원",
-      "category": "기술",
-      "posted_at": "2026-10-01",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -752,7 +718,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -769,24 +735,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000126343",
-      "title": "2026년 3차 물리ㆍ화학적 시험평가인증 지원사업 공고(메카노바이오활성소재 혁신의료기기 실증 기반구축)",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126343",
-      "apply_raw": "2026-09-09 ~ 2026-12-31",
-      "apply_start": "2026-09-09",
-      "apply_end": "2026-12-31",
-      "agency": "산업통상부",
-      "exec_agency": "전북대학교산학협력단",
-      "category": "기술",
-      "posted_at": "2026-09-10",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -803,7 +752,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -820,7 +769,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -837,7 +786,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -854,7 +803,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -871,7 +820,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -888,7 +837,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -905,7 +854,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -922,7 +871,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -939,7 +888,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -956,7 +905,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -973,24 +922,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000119235",
-      "title": "[부산] 2026년 AI실증지원센터 고성능 컴퓨터(HPC) 이용 지원사업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119235",
-      "apply_raw": "2026-03-06 ~ 2026-12-31",
-      "apply_start": "2026-03-06",
-      "apply_end": "2026-12-31",
-      "agency": "부산광역시",
-      "exec_agency": "부산정보산업진흥원",
-      "category": "기술",
-      "posted_at": "2026-03-09",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1007,7 +939,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1024,7 +956,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1041,7 +973,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1058,7 +990,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1075,7 +1007,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1092,7 +1024,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1109,7 +1041,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1126,7 +1058,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1143,7 +1075,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1160,7 +1092,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1177,7 +1109,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1194,24 +1126,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000126265",
-      "title": "대한상공회의소 무료 경영상담 지원사업 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126265",
-      "apply_raw": "2026-09-01 ~ 2026-12-31",
-      "apply_start": "2026-09-01",
-      "apply_end": "2026-12-31",
-      "agency": "서울특별시",
-      "exec_agency": "서울상공회의소",
-      "category": "경영",
-      "posted_at": "2026-09-08",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1228,7 +1143,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1245,24 +1160,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000126100",
-      "title": "2026년 3차 서울테크노파크 수요기술조사사업 참여기업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126100",
-      "apply_raw": "2026-09-02 ~ 2026-12-31",
-      "apply_start": "2026-09-02",
-      "apply_end": "2026-12-31",
-      "agency": "서울특별시",
-      "exec_agency": "서울테크노파크",
-      "category": "기술",
-      "posted_at": "2026-09-03",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1279,24 +1177,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000125511",
-      "title": "[서울] 종로구 2026년 소상공인 라이브커머스 지원사업 참여자 모집 재공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125511",
-      "apply_raw": "2026-08-12 ~ 2026-12-31",
-      "apply_start": "2026-08-12",
-      "apply_end": "2026-12-31",
-      "agency": "서울특별시",
-      "exec_agency": "기초자치단체",
-      "category": "내수",
-      "posted_at": "2026-08-18",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1313,7 +1194,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1330,7 +1211,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1347,7 +1228,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1364,7 +1245,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1381,7 +1262,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1398,7 +1279,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1415,7 +1296,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1432,24 +1313,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000122297",
-      "title": "[서울] 2026년 직장 내 성희롱ㆍ성폭력 예방 컨설팅 참여기업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122297",
-      "apply_raw": "2026-05-13 ~ 2026-12-31",
-      "apply_start": "2026-05-13",
-      "apply_end": "2026-12-31",
-      "agency": "서울특별시",
-      "exec_agency": "서울시여성가족재단",
-      "category": "경영",
-      "posted_at": "2026-05-21",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1466,7 +1330,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1483,7 +1347,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1500,7 +1364,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1517,7 +1381,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1534,24 +1398,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000119356",
-      "title": "[서울] 2026년 아이 키우기 좋은 기업 지원사업 육아휴직ㆍ출산휴가 기업지원금 및 출산휴가급여 근로자지원금 신청 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119356",
-      "apply_raw": "2026-03-11 ~ 2026-12-31",
-      "apply_start": "2026-03-11",
-      "apply_end": "2026-12-31",
-      "agency": "서울특별시",
-      "exec_agency": "서울시여성가족재단",
-      "category": "인력",
-      "posted_at": "2026-03-11",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1568,7 +1415,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1585,7 +1432,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1602,7 +1449,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1619,7 +1466,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1636,7 +1483,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1653,7 +1500,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1670,7 +1517,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1687,7 +1534,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1704,7 +1551,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1721,7 +1568,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1738,7 +1585,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1755,7 +1602,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1772,7 +1619,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1789,7 +1636,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1806,24 +1653,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000128169",
-      "title": "[경기] 화성시 2027년 유기농업자재 지원사업 신청 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128169",
-      "apply_raw": "2026-11-26 ~ 2026-12-31",
-      "apply_start": "2026-11-26",
-      "apply_end": "2026-12-31",
-      "agency": "경기도",
-      "exec_agency": "기초자치단체",
-      "category": "경영",
-      "posted_at": "2026-11-27",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1840,41 +1670,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000128025",
-      "title": "[경기] 하남시 2027년 유기농업자재 지원사업 신청 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128025",
-      "apply_raw": "2026-11-18 ~ 2026-12-31",
-      "apply_start": "2026-11-18",
-      "apply_end": "2026-12-31",
-      "agency": "경기도",
-      "exec_agency": "기초자치단체",
-      "category": "경영",
-      "posted_at": "2026-11-19",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000127899",
-      "title": "[경기] 양주시 2027년 유기농업자재 지원사업 신청 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127899",
-      "apply_raw": "2026-11-09 ~ 2026-12-31",
-      "apply_start": "2026-11-09",
-      "apply_end": "2026-12-31",
-      "agency": "경기도",
-      "exec_agency": "기초자치단체",
-      "category": "경영",
-      "posted_at": "2026-11-12",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1891,7 +1687,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1908,7 +1704,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1925,41 +1721,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000127686",
-      "title": "[경기] 남양주시 2027년 유기농업자재 지원사업 신청 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127686",
-      "apply_raw": "2026-11-02 ~ 2026-12-31",
-      "apply_start": "2026-11-02",
-      "apply_end": "2026-12-31",
-      "agency": "경기도",
-      "exec_agency": "기초자치단체",
-      "category": "경영",
-      "posted_at": "2026-11-04",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000127685",
-      "title": "[경기] 안산시 2027년 유기농업자재 지원사업 신청 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127685",
-      "apply_raw": "2026-11-03 ~ 2026-12-31",
-      "apply_start": "2026-11-03",
-      "apply_end": "2026-12-31",
-      "agency": "경기도",
-      "exec_agency": "기초자치단체",
-      "category": "경영",
-      "posted_at": "2026-11-04",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1976,7 +1738,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -1993,7 +1755,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2010,7 +1772,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2027,7 +1789,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2044,7 +1806,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2061,24 +1823,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000127174",
-      "title": "[경기] 포천시 2026년 사물인터넷(IoT) 측정기기 부착 지원사업 수정 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127174",
-      "apply_raw": "2026-10-13 ~ 2026-12-31",
-      "apply_start": "2026-10-13",
-      "apply_end": "2026-12-31",
-      "agency": "경기도",
-      "exec_agency": "경기대진테크노파크",
-      "category": "경영",
-      "posted_at": "2026-10-14",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2095,7 +1840,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2112,7 +1857,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2129,7 +1874,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2146,24 +1891,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000125680",
-      "title": "[경기] 2026년 2차 중소기업육성자금 융자지원계획 변경 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125680",
-      "apply_raw": "2026-09-01 ~ 2026-12-31",
-      "apply_start": "2026-09-01",
-      "apply_end": "2026-12-31",
-      "agency": "경기도",
-      "exec_agency": "경기신용보증재단",
-      "category": "금융",
-      "posted_at": "2026-08-21",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2180,7 +1908,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2197,7 +1925,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2214,7 +1942,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2231,7 +1959,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2248,7 +1976,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2265,7 +1993,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2282,7 +2010,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2299,41 +2027,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000123753",
-      "title": "[경기] 안산시 2026년 특화역량 BI 육성지원사업 ICTㆍSW 창업 컨설팅 지원 참여기업 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123753",
-      "apply_raw": "2026-06-29 ~ 2026-12-31",
-      "apply_start": "2026-06-29",
-      "apply_end": "2026-12-31",
-      "agency": "경기도",
-      "exec_agency": "경기테크노파크",
-      "category": "창업",
-      "posted_at": "2026-06-30",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000123174",
-      "title": "[경기] 포천시 2026년 현장기술 돌봄이 지원사업 모집 수정 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123174",
-      "apply_raw": "2026-06-12 ~ 2026-12-31",
-      "apply_start": "2026-06-12",
-      "apply_end": "2026-12-31",
-      "agency": "경기도",
-      "exec_agency": "경기대진테크노파크",
-      "category": "기술",
-      "posted_at": "2026-06-15",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2350,7 +2044,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2367,7 +2061,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2384,7 +2078,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2401,7 +2095,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2418,7 +2112,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2435,7 +2129,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2452,7 +2146,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2469,7 +2163,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2486,7 +2180,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2503,7 +2197,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2520,7 +2214,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2537,7 +2231,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2554,24 +2248,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000120340",
-      "title": "[경기] 2026년 섬유분야 유해물질 시험분석 및 인증지원 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120340",
-      "apply_raw": "2026-03-23 ~ 2026-12-31",
-      "apply_start": "2026-03-23",
-      "apply_end": "2026-12-31",
-      "agency": "경기도",
-      "exec_agency": "한국섬유소재연구원",
-      "category": "기술",
-      "posted_at": "2026-04-03",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2588,7 +2265,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2605,7 +2282,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2622,7 +2299,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2639,7 +2316,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2656,7 +2333,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2673,7 +2350,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2690,7 +2367,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2707,7 +2384,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2724,7 +2401,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2741,41 +2418,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000118943",
-      "title": "[경기] 2026년 기술이전 창업지원사업 필요기술 발굴지원 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118943",
-      "apply_raw": "2026-02-13 ~ 2026-12-31",
-      "apply_start": "2026-02-13",
-      "apply_end": "2026-12-31",
-      "agency": "경기도",
-      "exec_agency": "경기테크노파크",
-      "category": "창업",
-      "posted_at": "2026-02-26",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000118912",
-      "title": "[경기] 화성시 2026년 동탄 소공인복합지원센터 인프라 지원사업(장비ㆍ시설) 모집공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118912",
-      "apply_raw": "2026-02-02 ~ 2026-12-31",
-      "apply_start": "2026-02-02",
-      "apply_end": "2026-12-31",
-      "agency": "경기도",
-      "exec_agency": "기초자치단체",
-      "category": "경영",
-      "posted_at": "2026-02-26",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2792,7 +2435,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2809,7 +2452,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2826,7 +2469,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2843,7 +2486,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2860,7 +2503,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2877,7 +2520,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2894,7 +2537,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2911,7 +2554,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2928,7 +2571,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2945,7 +2588,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2962,7 +2605,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2979,7 +2622,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -2996,7 +2639,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3013,7 +2656,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3030,7 +2673,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3047,7 +2690,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3064,7 +2707,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3081,7 +2724,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3098,7 +2741,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3115,7 +2758,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3132,7 +2775,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3149,7 +2792,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3166,24 +2809,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000117167",
-      "title": "[경기] 포천시 2026년 소공인가구지원센터 운영 지원 사업 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117167",
-      "apply_raw": "2026-01-06 ~ 2026-12-31",
-      "apply_start": "2026-01-06",
-      "apply_end": "2026-12-31",
-      "agency": "경기도",
-      "exec_agency": "경기대진테크노파크",
-      "category": "경영",
-      "posted_at": "2026-01-06",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3200,7 +2826,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3217,7 +2843,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3234,7 +2860,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3251,7 +2877,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3268,7 +2894,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3285,24 +2911,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000128282",
-      "title": "[인천] 중국 선양시 온ㆍ오프라인 입점 지원사업 연계 지원 참가업체 모집 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128282",
-      "apply_raw": "2026-03-11 ~ 2026-12-31",
-      "apply_start": "2026-03-11",
-      "apply_end": "2026-12-31",
-      "agency": "인천광역시",
-      "exec_agency": "인천상공회의소",
-      "category": "수출",
-      "posted_at": "2026-12-07",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3319,7 +2928,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3336,24 +2945,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000128019",
-      "title": "[인천] 강화군 2027년 유기농업자재 지원사업 신청 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128019",
-      "apply_raw": "2026-11-12 ~ 2026-12-31",
-      "apply_start": "2026-11-12",
-      "apply_end": "2026-12-31",
-      "agency": "인천광역시",
-      "exec_agency": "기초자치단체",
-      "category": "경영",
-      "posted_at": "2026-11-19",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3370,24 +2962,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000126743",
-      "title": "2026년 하반기 인천 단체관광객 유치 인센티브제 운영 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126743",
-      "apply_raw": "2026-09-16 ~ 2026-12-31",
-      "apply_start": "2026-09-16",
-      "apply_end": "2026-12-31",
-      "agency": "인천광역시",
-      "exec_agency": "기초자치단체",
-      "category": "경영",
-      "posted_at": "2026-09-23",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3404,7 +2979,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3421,7 +2996,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3438,7 +3013,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3455,7 +3030,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3472,7 +3047,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3489,7 +3064,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3506,7 +3081,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3523,7 +3098,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3540,7 +3115,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3557,24 +3132,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000120679",
-      "title": "[인천] 2026년 시제품제작 장비 (3D 프린팅) 공동활용 지원 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120679",
-      "apply_raw": "2026-04-01 ~ 2026-12-31",
-      "apply_start": "2026-04-01",
-      "apply_end": "2026-12-31",
-      "agency": "인천광역시",
-      "exec_agency": "인천테크노파크",
-      "category": "기술",
-      "posted_at": "2026-04-10",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3591,7 +3149,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3608,7 +3166,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3625,7 +3183,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3642,24 +3200,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000119272",
-      "title": "2026년 유니버설디자인리빙랩 제품 사용성조사 장비 공동활용 지원안내 공고",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119272",
-      "apply_raw": "2026-03-06 ~ 2026-12-31",
-      "apply_start": "2026-03-06",
-      "apply_end": "2026-12-31",
-      "agency": "인천광역시",
-      "exec_agency": "인천테크노파크",
-      "category": "기술",
-      "posted_at": "2026-03-09",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3676,7 +3217,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3693,7 +3234,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3710,7 +3251,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3727,7 +3268,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3744,7 +3285,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3761,7 +3302,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3778,7 +3319,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3795,7 +3336,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3812,7 +3353,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3829,7 +3370,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3846,7 +3387,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3863,7 +3404,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3880,7 +3421,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3897,24 +3438,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
-    },
-    {
-      "source": "bizinfo",
-      "source_id": "PBLN_000000000117307",
-      "title": "[인천] 2026년 가상융합산업 콘텐츠 제작 장비 임차지원 공고(인천 가상융합산업 혁신센터)",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117307",
-      "apply_raw": "2026-01-23 ~ 2026-12-31",
-      "apply_start": "2026-01-23",
-      "apply_end": "2026-12-31",
-      "agency": "인천광역시",
-      "exec_agency": "인천테크노파크",
-      "category": "기술",
-      "posted_at": "2026-01-09",
-      "status": "",
-      "location": "",
-      "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3931,7 +3455,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "bizinfo",
@@ -3948,7 +3472,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "kiria",
@@ -3965,7 +3489,7 @@
       "status": "진행중",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "kiria",
@@ -3982,7 +3506,7 @@
       "status": "진행중",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "kiria",
@@ -3999,7 +3523,7 @@
       "status": "완료",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "kiria",
@@ -4016,7 +3540,7 @@
       "status": "완료",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "kiria",
@@ -4033,7 +3557,7 @@
       "status": "완료",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "kiria",
@@ -4050,7 +3574,7 @@
       "status": "완료",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "kiria",
@@ -4067,7 +3591,7 @@
       "status": "완료",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "kiria",
@@ -4084,7 +3608,7 @@
       "status": "완료",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "kiria",
@@ -4101,7 +3625,7 @@
       "status": "완료",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "kiria",
@@ -4118,14 +3642,14 @@
       "status": "완료",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
       "source_id": "17075",
       "title": "「2027년 AI컴퓨팅 자원 운용지원 사업」 GPU 사용자 모집(27-1차) 공고",
       "url": "https://www.nipa.kr/home/2-2/17075",
-      "apply_raw": "D-31",
+      "apply_raw": "D-30",
       "apply_start": null,
       "apply_end": "2027-01-31",
       "agency": "정보통신산업진흥원",
@@ -4135,14 +3659,14 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
       "source_id": "17072",
       "title": "2027년 AX원스톱바우처 지원사업 공급기업 모집 공고",
       "url": "https://www.nipa.kr/home/2-2/17072",
-      "apply_raw": "D-12",
+      "apply_raw": "D-11",
       "apply_start": null,
       "apply_end": "2027-01-12",
       "agency": "정보통신산업진흥원",
@@ -4152,14 +3676,14 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
       "source_id": "17071",
       "title": "2027년 AI 청년창업기업 동반성장 바우처 지원사업 공급기업 모집 공고",
       "url": "https://www.nipa.kr/home/2-2/17071",
-      "apply_raw": "D-12",
+      "apply_raw": "D-11",
       "apply_start": null,
       "apply_end": "2027-01-12",
       "agency": "정보통신산업진흥원",
@@ -4169,14 +3693,14 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
       "source_id": "17070",
       "title": "2027년 AI바우처 지원사업 공급기업 모집 공고",
       "url": "https://www.nipa.kr/home/2-2/17070",
-      "apply_raw": "D-12",
+      "apply_raw": "D-11",
       "apply_start": null,
       "apply_end": "2027-01-12",
       "agency": "정보통신산업진흥원",
@@ -4186,14 +3710,14 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
       "source_id": "17068",
       "title": "2027년 중소기업 클라우드 서비스 보급·확산 지원사업 공급기업(컨설팅 포함) 모집 공고",
       "url": "https://www.nipa.kr/home/2-2/17068",
-      "apply_raw": "D-12",
+      "apply_raw": "D-11",
       "apply_start": null,
       "apply_end": "2027-01-12",
       "agency": "정보통신산업진흥원",
@@ -4203,14 +3727,14 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
       "source_id": "17067",
       "title": "2027 가상융합산업허브 입주기업 모집(1차)",
       "url": "https://www.nipa.kr/home/2-2/17067",
-      "apply_raw": "D-29",
+      "apply_raw": "D-28",
       "apply_start": null,
       "apply_end": "2027-01-29",
       "agency": "정보통신산업진흥원",
@@ -4220,14 +3744,14 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
       "source_id": "17066",
       "title": "KAIN 싱가포르 AI 프로젝트 수행기업 사무공간 시범지원 모집 공고",
       "url": "https://www.nipa.kr/home/2-2/17066",
-      "apply_raw": "D-34",
+      "apply_raw": "D-33",
       "apply_start": null,
       "apply_end": "2027-02-03",
       "agency": "정보통신산업진흥원",
@@ -4237,14 +3761,14 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
       "source_id": "17056",
       "title": "2027년도「AI컴퓨팅자원」 운영기관 모집 공고",
       "url": "https://www.nipa.kr/home/2-2/17056",
-      "apply_raw": "D-25",
+      "apply_raw": "D-24",
       "apply_start": null,
       "apply_end": "2027-01-25",
       "agency": "정보통신산업진흥원",
@@ -4254,14 +3778,14 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
       "source_id": "17037",
       "title": "2027년 지역 가상융합산업혁신센터 모집 공고",
       "url": "https://www.nipa.kr/home/2-2/17037",
-      "apply_raw": "D-18",
+      "apply_raw": "D-17",
       "apply_start": null,
       "apply_end": "2027-01-18",
       "agency": "정보통신산업진흥원",
@@ -4271,14 +3795,14 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
       "source_id": "17036",
       "title": "2027년 디지털콘텐츠기업 성장지원센터 운영 사업수행기관 모집 공고",
       "url": "https://www.nipa.kr/home/2-2/17036",
-      "apply_raw": "D-15",
+      "apply_raw": "D-14",
       "apply_start": null,
       "apply_end": "2027-01-15",
       "agency": "정보통신산업진흥원",
@@ -4288,7 +3812,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4297,7 +3821,7 @@
       "url": "https://www.nipa.kr/home/2-2/17006",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4305,7 +3829,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4314,7 +3838,7 @@
       "url": "https://www.nipa.kr/home/2-2/16982",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4322,7 +3846,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4331,7 +3855,7 @@
       "url": "https://www.nipa.kr/home/2-2/16976",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4339,7 +3863,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4348,7 +3872,7 @@
       "url": "https://www.nipa.kr/home/2-2/16969",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4356,7 +3880,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4365,7 +3889,7 @@
       "url": "https://www.nipa.kr/home/2-2/16967",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4373,7 +3897,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4382,7 +3906,7 @@
       "url": "https://www.nipa.kr/home/2-2/16952",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4390,7 +3914,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4399,7 +3923,7 @@
       "url": "https://www.nipa.kr/home/2-2/16953",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4407,7 +3931,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4416,7 +3940,7 @@
       "url": "https://www.nipa.kr/home/2-2/16931",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4424,7 +3948,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4433,7 +3957,7 @@
       "url": "https://www.nipa.kr/home/2-2/16922",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4441,7 +3965,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4450,7 +3974,7 @@
       "url": "https://www.nipa.kr/home/2-2/16921",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4458,7 +3982,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4467,7 +3991,7 @@
       "url": "https://www.nipa.kr/home/2-2/16900",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4475,7 +3999,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4484,7 +4008,7 @@
       "url": "https://www.nipa.kr/home/2-2/16897",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4492,7 +4016,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4501,7 +4025,7 @@
       "url": "https://www.nipa.kr/home/2-2/16887",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4509,7 +4033,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4518,7 +4042,7 @@
       "url": "https://www.nipa.kr/home/2-2/16883",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4526,7 +4050,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4535,7 +4059,7 @@
       "url": "https://www.nipa.kr/home/2-2/16882",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4543,7 +4067,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4552,7 +4076,7 @@
       "url": "https://www.nipa.kr/home/2-2/16872",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4560,7 +4084,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4569,7 +4093,7 @@
       "url": "https://www.nipa.kr/home/2-2/16866",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4577,7 +4101,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4586,7 +4110,7 @@
       "url": "https://www.nipa.kr/home/2-2/16852",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4594,7 +4118,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4603,7 +4127,7 @@
       "url": "https://www.nipa.kr/home/2-2/16827",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4611,7 +4135,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "nipa",
@@ -4620,7 +4144,7 @@
       "url": "https://www.nipa.kr/home/2-2/16820",
       "apply_raw": "종료",
       "apply_start": null,
-      "apply_end": "2026-12-30",
+      "apply_end": "2026-12-31",
       "agency": "정보통신산업진흥원",
       "exec_agency": "정보통신산업진흥원",
       "category": "ICT",
@@ -4628,7 +4152,7 @@
       "status": "",
       "location": "",
       "founding": "",
-      "collected_at": "2026-12-31"
+      "collected_at": "2027-01-01"
     },
     {
       "source": "snip",
